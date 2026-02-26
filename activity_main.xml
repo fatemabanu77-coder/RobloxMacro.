@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#0D0D1A">
+
+    <TextView
+        android:text="⚔️ TSB Macro"
+        android:textSize="28sp"
+        android:textColor="#0A84FF"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="8dp"/>
+
+    <TextView
+        android:text="The Strongest Battleground"
+        android:textSize="14sp"
+        android:textColor="#AAAACC"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="32dp"/>
+
+    <TextView
+        android:id="@+id/statusText"
+        android:textSize="14sp"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="24dp"
+        android:lineSpacingExtra="6dp"/>
+
+    <Button
+        android:id="@+id/btnPermission"
+        android:text="Grant Overlay Permission"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#FF9500"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnStart"
+        android:text="▶  Start Overlay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#30D158"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnStop"
+        android:text="■  Stop Overlay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#FF453A"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:text="HOW TO USE:"
+        android:textColor="#0A84FF"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:text="1. Grant overlay permission\n2. Tap Start Overlay\n3. Open Roblox TSB\n4. Tap the blue ⓜ button to toggle macro ON/OFF\n5. Long press ⓜ to open settings menu\n6. Drag ⓜ to reposition it\n7. Lock position in the settings menu"
+        android:textColor="#CCCCCC"
+        android:textSize="13sp"
+        android:lineSpacingExtra="6dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"/>
+
+</LinearLayout>
